@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/CSS/style.css">
+    <title>Progress Tracker</title>
+</head>
+
+<body>
+    <header class="nav-bar">
+        <label class="title">Progress Tracker</label>
+    </header>
+    <main class="main-container">
+        <div class="bar" style="display:none;">
+            <label class="tab">Home</label>
+            <button class="btn" id="addbtn"><img src="/IMAGES/addcircle.svg">Add Project</button>
+        </div>
+        <div class="content" style="display: none;">
+            <div class="info-bar">
+                <label style="padding-left: 20px;">Sr.</label>
+                <label style="padding-left: 40px;">Project Description</label>
+                <label style="padding-left: 41rem;">Progress</label>
+                <label style="padding-left: 170px;">Type</label>
+                <label style="padding-left: 220px;">Deadline</label>
+            </div>
+            <div class="details-table">
+                <div class="sr-no bdr" id="serial">
+                    <div class="serial-no">
+                        <h3 style="margin-bottom: 10px;border-bottom: 1.5px solid grey;">1</h3>
+                    </div>
+
+
+                </div>
+                <div class="project-details bdr" id="projects">
+
+                    
+                </div>
+                <div class="project-type bdr" id="type">
+                    
+                </div>
+                <div class="last-date bdr" id="deadline">
+                    
+                </div>
+            </div>
+        </div>
+        <div class="add-project-section" style="display: none;">
+            <h1 style="text-align: center;">Add Project</h1>
+            <div class="proj-input-section">
+                <div class="proj-name-section">
+                    <div class="input-info">
+                        <label class="info">Project Name:</label><br>
+                        <input class="input-field" type="text" placeholder="Project Name" id="project-name" required><br><br>
+                        <label class="info">Deadline:</label><br>
+                        <input class="input-field" type="text" placeholder="01/01/2024" id="project-deadline" required><br><br>
+                        <label class="info">Project Type:</label><br>
+                        <input class="input-field" type="text" placeholder="Project Type" id="project-type" required><br><br>
+                    </div>
+                </div>
+                <div class="line"></div>
+                <div class="proj-task-section">
+                    <div class="input-info">
+                        <label class="info">Add Tasks of your Project:</label><br>
+                        <div style="display: flex;">
+                            <input class="input-field" style="width: 90%;" type="text" placeholder="Tasks"
+                                id="project-tasks">&nbsp;<button class="add-task-btn">
+                                <img src="/IMAGES/add.svg"></button>
+                        </div><br><br>
+                        <div class="tasks">
+        
+        
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="add-btn-section">
+                <button class="add-proj-btn" id="add-proj-btn">Add-Project</button>
+            </div>
+        </div>
+        <div class="login-section" style="display: block;">
+            <h2 class="signin">Sign-In</h2><br><br>
+            <label class="login-label">Username</label><br>
+            <input type="text" class="login-input" id="username" placeholder="Username"><br><br>
+            <label class="login-label">Password</label><br>
+            <input type="password" class="login-input" id="password" placeholder="Password"><br><br>
+            <select name="role" id="role">
+                <option class="option" value="0">--Select Role</option>
+                <option class="option" value="admin">Admin</option>
+                <option class="option" value="User">User</option>
+            </select><br><br>
+            <button class="signin-btn">Sign-In</button>
+        </div>
+    </main>
+    <footer class="footer"></footer>
+</body>
+<script src="/SCRIPTS/script.js"></script>
+
+</html>
